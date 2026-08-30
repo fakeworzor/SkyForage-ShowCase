@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  /* Slate/Zinc Dark theme inspired by eliteskyblock.com */
+  --color-bark: #09090b; /* page background (Zinc 950) */
+  --color-moss: #0f0f13; /* raised surface / cards (Zinc 900) */
+  --color-glade: #18181b; /* panel (Zinc 850) */
+  --color-thicket: #27272a; /* borders (Zinc 800) */
+  --color-canopy: #10b981; /* primary accent (emerald green) */
+  --color-sap: #34d399; /* secondary accent (lime/light-emerald) */
+  --color-coin: #fbbf24; /* coins / gold */
+  --color-whisper: #38bdf8; /* forest whispers (cyan) */
+  --color-desert: #e8a33d; /* desert whispers (sand) — 0.27 second HOTF currency */
+  --color-hunter: #ff55ff; /* hunter fortune (pink / light purple) */
+  --color-timber: #d64545; /* timber (dark red) — 0.27.0.24 whole-tree fell chance; matches the game's §4 Timber line, lifted off pure #aa0000 for legibility on the dark background */
+  --color-bone: #fafafa; /* primary text (Zinc 50) */
+  --color-fog: #a1a1aa; /* muted text (Zinc 400) */
+
+  /* SkyBlock rarity colors (Minecraft chat colors) */
+  --color-rarity-common: #aaaaaa;
+  --color-rarity-uncommon: #55ff55;
+  --color-rarity-rare: #5555ff;
+  --color-rarity-epic: #aa00aa;
+  --color-rarity-legendary: #ffaa00;
+  --color-rarity-mythic: #ff55ff;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-pixel: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-bark);
+  color: var(--color-bone);
+  background-image: radial-gradient(
+      ellipse 80% 50% at 50% -20%,
+      rgb(16 185 129 / 0.05),
+      transparent
+    ),
+    radial-gradient(ellipse 60% 40% at 85% 100%, rgb(52 211 153 / 0.02), transparent);
+  background-attachment: fixed;
+}
+
+::selection {
+  background-color: var(--color-canopy);
+  color: #09090b;
+}
+
+/* Minecraft-style item tooltip container */
+.mc-tooltip {
+  background: #0f0a15;
+  border: 2px solid #2d0a5e;
+  outline: 1px solid #0f0a15;
+  font-family: var(--font-pixel);
+  line-height: 1.35;
+}
+
+/*
+ * SkyBlock stat symbols (⸙ ☘ ⸕ ꕮ ⎋ …) are missing from most system fonts —
+ * e.g. no stock macOS font has ⸙ (U+2E19, Sweep) at all. We ship a 1.6 KB
+ * GNU Unifont subset covering exactly these codepoints; unicode-range scopes
+ * it so ONLY the stat symbols use it (pixel glyphs, like in-game) and all
+ * other text keeps its normal font.
+ */
+@font-face {
+  font-family: "SkyForage Symbols";
+  src: url("/fonts/skyforage-symbols.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+2E19, U+2E15, U+2E1B, U+2E0E, U+A56E, U+238B, U+26B6,
+    U+274D, U+2618, U+0D60, U+2AFD, U+02AC, U+259A, U+2764, U+2763, U+2748,
+    U+2741, U+2620, U+2623, U+2726, U+270E, U+24C8, U+2742, U+2668, U+2694,
+    U+0E51, U+2663, U+272F, U+2727, U+2602, U+2693, U+262F, U+2737, U+2744,
+    U+0444, U+03B1, U+222E, U+272A;
+}
+
+.mc-symbols {
+  font-family: "SkyForage Symbols", var(--font-sans), sans-serif;
+}
+.mc-tooltip .mc-symbols {
+  font-family: "SkyForage Symbols", var(--font-pixel), sans-serif;
+}
+
+/* Crisp upscaling for 16x16 Minecraft item textures */
+.pixelated {
+  image-rendering: pixelated;
+}
+
+/* Scrollbar to match theme */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-thicket) transparent;
+}
+

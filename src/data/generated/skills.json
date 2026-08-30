@@ -1,0 +1,1089 @@
+{
+  "lastUpdated": 1787860351229,
+  "gameVersion": "0.27.0.24",
+  "FORAGING": {
+    "name": "Foraging",
+    "maxLevel": 57,
+    "levels": [
+      {
+        "level": 1,
+        "totalExpRequired": 50,
+        "unlocks": [
+          "+Access to The Park",
+          "Logger I   Grants +4  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+100 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 2,
+        "totalExpRequired": 175,
+        "unlocks": [
+          "Logger II   Grants +4➜8  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+250 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 3,
+        "totalExpRequired": 375,
+        "unlocks": [
+          "Logger III   Grants +8➜12  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+500 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 4,
+        "totalExpRequired": 675,
+        "unlocks": [
+          "Logger IV   Grants +12➜16  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+750 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 5,
+        "totalExpRequired": 1175,
+        "unlocks": [
+          "Logger V   Grants +16➜20  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+1,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 6,
+        "totalExpRequired": 1925,
+        "unlocks": [
+          "Logger VI   Grants +20➜24  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+2,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 7,
+        "totalExpRequired": 2925,
+        "unlocks": [
+          "Logger VII   Grants +24➜28  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+3,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 8,
+        "totalExpRequired": 4425,
+        "unlocks": [
+          "Logger VIII   Grants +28➜32  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+4,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 9,
+        "totalExpRequired": 6425,
+        "unlocks": [
+          "Logger IX   Grants +32➜36  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+5,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 10,
+        "totalExpRequired": 9925,
+        "unlocks": [
+          "Logger X   Grants +36➜40  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+7,500 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 11,
+        "totalExpRequired": 14925,
+        "unlocks": [
+          "Logger XI   Grants +40➜44  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+10,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 12,
+        "totalExpRequired": 22425,
+        "unlocks": [
+          "+Access to Galatea",
+          "Logger XII   Grants +44➜48  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+15,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 13,
+        "totalExpRequired": 32425,
+        "unlocks": [
+          "Logger XIII   Grants +48➜52  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+20,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 14,
+        "totalExpRequired": 47425,
+        "unlocks": [
+          "Logger XIV   Grants +52➜56  Foraging Fortune, which increases your chance for multiple logs.",
+          "+1  Strength",
+          "+25,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 15,
+        "totalExpRequired": 67425,
+        "unlocks": [
+          "Logger XV   Grants +56➜60  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+30,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 16,
+        "totalExpRequired": 97425,
+        "unlocks": [
+          "Logger XVI   Grants +60➜64  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+40,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 17,
+        "totalExpRequired": 147425,
+        "unlocks": [
+          "Logger XVII   Grants +64➜68  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+50,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 18,
+        "totalExpRequired": 222425,
+        "unlocks": [
+          "Logger XVIII   Grants +68➜72  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+65,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 19,
+        "totalExpRequired": 322425,
+        "unlocks": [
+          "Logger XIX   Grants +72➜76  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+80,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 20,
+        "totalExpRequired": 522425,
+        "unlocks": [
+          "Logger XX   Grants +76➜80  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+100,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 21,
+        "totalExpRequired": 822425,
+        "unlocks": [
+          "Logger XXI   Grants +80➜84  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+125,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 22,
+        "totalExpRequired": 1222425,
+        "unlocks": [
+          "Logger XXII   Grants +84➜88  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+150,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 23,
+        "totalExpRequired": 1722425,
+        "unlocks": [
+          "Logger XXIII   Grants +88➜92  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+175,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 24,
+        "totalExpRequired": 2322425,
+        "unlocks": [
+          "Logger XXIV   Grants +92➜96  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+200,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 25,
+        "totalExpRequired": 3022425,
+        "unlocks": [
+          "Logger XXV   Grants +96➜100  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+225,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 26,
+        "totalExpRequired": 3822425,
+        "unlocks": [
+          "Logger XXVI   Grants +100➜104  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+250,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 27,
+        "totalExpRequired": 4722425,
+        "unlocks": [
+          "Logger XXVII   Grants +104➜108  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+275,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 28,
+        "totalExpRequired": 5722425,
+        "unlocks": [
+          "Logger XXVIII   Grants +108➜112  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+300,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 29,
+        "totalExpRequired": 6822425,
+        "unlocks": [
+          "Logger XXIX   Grants +112➜116  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+325,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 30,
+        "totalExpRequired": 8022425,
+        "unlocks": [
+          "Logger XXX   Grants +116➜120  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+350,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 31,
+        "totalExpRequired": 9322425,
+        "unlocks": [
+          "Logger XXXI   Grants +120➜124  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+375,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 32,
+        "totalExpRequired": 10722425,
+        "unlocks": [
+          "Logger XXXII   Grants +124➜128  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+400,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 33,
+        "totalExpRequired": 12222425,
+        "unlocks": [
+          "Logger XXXIII   Grants +128➜132  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+425,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 34,
+        "totalExpRequired": 13822425,
+        "unlocks": [
+          "Logger XXXIV   Grants +132➜136  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+450,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 35,
+        "totalExpRequired": 15522425,
+        "unlocks": [
+          "Logger XXXV   Grants +136➜140  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+475,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 36,
+        "totalExpRequired": 17322425,
+        "unlocks": [
+          "Logger XXXVI   Grants +140➜144  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+500,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 37,
+        "totalExpRequired": 19222425,
+        "unlocks": [
+          "Logger XXXVII   Grants +144➜148  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+550,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 38,
+        "totalExpRequired": 21222425,
+        "unlocks": [
+          "Logger XXXVIII   Grants +148➜152  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+600,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 39,
+        "totalExpRequired": 23322425,
+        "unlocks": [
+          "Logger XXXIX   Grants +152➜156  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+650,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 40,
+        "totalExpRequired": 25522425,
+        "unlocks": [
+          "Logger XL   Grants +156➜160  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+700,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 41,
+        "totalExpRequired": 27822425,
+        "unlocks": [
+          "Logger XLI   Grants +160➜164  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+750,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 42,
+        "totalExpRequired": 30222425,
+        "unlocks": [
+          "Logger XLII   Grants +164➜168  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+800,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 43,
+        "totalExpRequired": 32722425,
+        "unlocks": [
+          "Logger XLIII   Grants +168➜172  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+850,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 44,
+        "totalExpRequired": 35322425,
+        "unlocks": [
+          "Logger XLIV   Grants +172➜176  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+900,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 45,
+        "totalExpRequired": 38072425,
+        "unlocks": [
+          "Logger XLV   Grants +176➜180  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 46,
+        "totalExpRequired": 40972425,
+        "unlocks": [
+          "Logger XLVI   Grants +180➜184  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 47,
+        "totalExpRequired": 44072425,
+        "unlocks": [
+          "Logger XLVII   Grants +184➜188  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 48,
+        "totalExpRequired": 47472425,
+        "unlocks": [
+          "Logger XLVIII   Grants +188➜192  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 49,
+        "totalExpRequired": 51172425,
+        "unlocks": [
+          "Logger XLIX   Grants +192➜196  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 50,
+        "totalExpRequired": 55172425,
+        "unlocks": [
+          "Logger L   Grants +196➜200  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 51,
+        "totalExpRequired": 59472425,
+        "unlocks": [
+          "Logger LI   Grants +200➜204  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+30 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 52,
+        "totalExpRequired": 64072425,
+        "unlocks": [
+          "Logger LII   Grants +204➜208  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+30 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 53,
+        "totalExpRequired": 68972425,
+        "unlocks": [
+          "Logger LIII   Grants +208➜212  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+30 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 54,
+        "totalExpRequired": 74172425,
+        "unlocks": [
+          "Logger LIV   Grants +212➜216  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+30 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 55,
+        "totalExpRequired": 79672425,
+        "unlocks": [
+          "Logger LV   Grants +216➜220  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+30 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 56,
+        "totalExpRequired": 85472425,
+        "unlocks": [
+          "Logger LVI   Grants +220➜224  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+30 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 57,
+        "totalExpRequired": 91572425,
+        "unlocks": [
+          "Logger LVII   Grants +224➜228  Foraging Fortune, which increases your chance for multiple logs.",
+          "+2  Strength",
+          "+1,000,000 Coins",
+          "+30 SkyBlock XP"
+        ]
+      }
+    ]
+  },
+  "HUNTING": {
+    "name": "Hunting",
+    "maxLevel": 50,
+    "levels": [
+      {
+        "level": 1,
+        "totalExpRequired": 50,
+        "unlocks": [
+          "Charming I   Grants +0.04 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+100 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 2,
+        "totalExpRequired": 175,
+        "unlocks": [
+          "Charming II   Grants +0.04➜0.08 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+250 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 3,
+        "totalExpRequired": 375,
+        "unlocks": [
+          "Charming III   Grants +0.08➜0.12 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+500 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 4,
+        "totalExpRequired": 675,
+        "unlocks": [
+          "Charming IV   Grants +0.12➜0.16 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+750 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 5,
+        "totalExpRequired": 1175,
+        "unlocks": [
+          "Charming V   Grants +0.16➜0.2 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+1,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 6,
+        "totalExpRequired": 1925,
+        "unlocks": [
+          "Charming VI   Grants +0.2➜0.24 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+2,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 7,
+        "totalExpRequired": 2925,
+        "unlocks": [
+          "Charming VII   Grants +0.24➜0.28 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+3,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 8,
+        "totalExpRequired": 4425,
+        "unlocks": [
+          "Charming VIII   Grants +0.28➜0.32 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+4,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 9,
+        "totalExpRequired": 6425,
+        "unlocks": [
+          "Charming IX   Grants +0.32➜0.36 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+5,000 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 10,
+        "totalExpRequired": 9925,
+        "unlocks": [
+          "Charming X   Grants +0.36➜0.4 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+7,500 Coins",
+          "+5 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 11,
+        "totalExpRequired": 14925,
+        "unlocks": [
+          "Charming XI   Grants +0.4➜0.44 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+10,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 12,
+        "totalExpRequired": 22425,
+        "unlocks": [
+          "Charming XII   Grants +0.44➜0.48 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+15,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 13,
+        "totalExpRequired": 32425,
+        "unlocks": [
+          "Charming XIII   Grants +0.48➜0.52 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+20,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 14,
+        "totalExpRequired": 47425,
+        "unlocks": [
+          "Charming XIV   Grants +0.52➜0.56 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+25,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 15,
+        "totalExpRequired": 67425,
+        "unlocks": [
+          "+Access to Critter Safari",
+          "Charming XV   Grants +0.56➜0.6 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+30,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 16,
+        "totalExpRequired": 97425,
+        "unlocks": [
+          "Charming XVI   Grants +0.6➜0.64 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+40,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 17,
+        "totalExpRequired": 147425,
+        "unlocks": [
+          "Charming XVII   Grants +0.64➜0.68 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+50,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 18,
+        "totalExpRequired": 222425,
+        "unlocks": [
+          "Charming XVIII   Grants +0.68➜0.72 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+65,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 19,
+        "totalExpRequired": 322425,
+        "unlocks": [
+          "Charming XIX   Grants +0.72➜0.76 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+80,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 20,
+        "totalExpRequired": 522425,
+        "unlocks": [
+          "Charming XX   Grants +0.76➜0.8 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+100,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 21,
+        "totalExpRequired": 822425,
+        "unlocks": [
+          "Charming XXI   Grants +0.8➜0.84 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+125,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 22,
+        "totalExpRequired": 1222425,
+        "unlocks": [
+          "Charming XXII   Grants +0.84➜0.88 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+150,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 23,
+        "totalExpRequired": 1722425,
+        "unlocks": [
+          "Charming XXIII   Grants +0.88➜0.92 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+175,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 24,
+        "totalExpRequired": 2322425,
+        "unlocks": [
+          "Charming XXIV   Grants +0.92➜0.96 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+200,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 25,
+        "totalExpRequired": 3022425,
+        "unlocks": [
+          "Charming XXV   Grants +0.96➜1 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+225,000 Coins",
+          "+10 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 26,
+        "totalExpRequired": 3822425,
+        "unlocks": [
+          "Charming XXVI   Grants +1➜1.04 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+250,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 27,
+        "totalExpRequired": 4722425,
+        "unlocks": [
+          "Charming XXVII   Grants +1.04➜1.08 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+275,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 28,
+        "totalExpRequired": 5722425,
+        "unlocks": [
+          "Charming XXVIII   Grants +1.08➜1.12 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+300,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 29,
+        "totalExpRequired": 6822425,
+        "unlocks": [
+          "Charming XXIX   Grants +1.12➜1.16 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+325,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 30,
+        "totalExpRequired": 8022425,
+        "unlocks": [
+          "Charming XXX   Grants +1.16➜1.2 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+350,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 31,
+        "totalExpRequired": 9322425,
+        "unlocks": [
+          "Charming XXXI   Grants +1.2➜1.24 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+375,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 32,
+        "totalExpRequired": 10722425,
+        "unlocks": [
+          "Charming XXXII   Grants +1.24➜1.28 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+400,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 33,
+        "totalExpRequired": 12222425,
+        "unlocks": [
+          "Charming XXXIII   Grants +1.28➜1.32 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+425,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 34,
+        "totalExpRequired": 13822425,
+        "unlocks": [
+          "Charming XXXIV   Grants +1.32➜1.36 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+450,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 35,
+        "totalExpRequired": 15522425,
+        "unlocks": [
+          "Charming XXXV   Grants +1.36➜1.4 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+475,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 36,
+        "totalExpRequired": 17322425,
+        "unlocks": [
+          "Charming XXXVI   Grants +1.4➜1.44 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+500,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 37,
+        "totalExpRequired": 19222425,
+        "unlocks": [
+          "Charming XXXVII   Grants +1.44➜1.48 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+550,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 38,
+        "totalExpRequired": 21222425,
+        "unlocks": [
+          "Charming XXXVIII   Grants +1.48➜1.52 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+600,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 39,
+        "totalExpRequired": 23322425,
+        "unlocks": [
+          "Charming XXXIX   Grants +1.52➜1.56 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+650,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 40,
+        "totalExpRequired": 25522425,
+        "unlocks": [
+          "Charming XL   Grants +1.56➜1.6 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+700,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 41,
+        "totalExpRequired": 27822425,
+        "unlocks": [
+          "Charming XLI   Grants +1.6➜1.64 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+750,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 42,
+        "totalExpRequired": 30222425,
+        "unlocks": [
+          "Charming XLII   Grants +1.64➜1.68 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+800,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 43,
+        "totalExpRequired": 32722425,
+        "unlocks": [
+          "Charming XLIII   Grants +1.68➜1.72 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+850,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 44,
+        "totalExpRequired": 35322425,
+        "unlocks": [
+          "Charming XLIV   Grants +1.72➜1.76 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+900,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 45,
+        "totalExpRequired": 38072425,
+        "unlocks": [
+          "Charming XLV   Grants +1.76➜1.8 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 46,
+        "totalExpRequired": 40972425,
+        "unlocks": [
+          "Charming XLVI   Grants +1.8➜1.84 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 47,
+        "totalExpRequired": 44072425,
+        "unlocks": [
+          "Charming XLVII   Grants +1.84➜1.88 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 48,
+        "totalExpRequired": 47472425,
+        "unlocks": [
+          "Charming XLVIII   Grants +1.88➜1.92 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 49,
+        "totalExpRequired": 51172425,
+        "unlocks": [
+          "Charming XLIX   Grants +1.92➜1.96 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      },
+      {
+        "level": 50,
+        "totalExpRequired": 55172425,
+        "unlocks": [
+          "Charming L   Grants +1.96➜2 ❣ Charm Chance.",
+          "+1  Hunting Fortune",
+          "+1,000,000 Coins",
+          "+20 SkyBlock XP"
+        ]
+      }
+    ]
+  }
+}

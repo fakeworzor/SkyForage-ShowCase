@@ -1,0 +1,97 @@
+import ItemIcon from "@/components/ui/ItemIcon";
+
+export const metadata = {
+  title: "Tree Styles: Chop Order Matters",
+  description:
+    "Every Galatea tree has a correct cutting order. Cutting wrong costs you half your Sweep.",
+  category: "galatea",
+  updatedFor: "0.27.0.24",
+  order: 2,
+};
+
+# Tree Styles: Chop Order Matters
+
+Every Galatea tree species has a designated **Style**—the precise anatomical order its parts must be cut. Ignoring tree styles is the most common reason new foragers experience reduced log output.
+
+<div className="grid md:grid-cols-3 gap-6 my-6 not-prose">
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="FIG_LOG" size={28} />
+        <h3 className="font-pixel text-lg text-canopy m-0">Fig Style: Trunk → Branches</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Start with the center column, then clear the crown.</p>
+      <div className="flex flex-col gap-2 text-xs">
+        <div className="flex items-center justify-between border-b border-thicket pb-1.5">
+          <span className="text-bone">1. Trunk</span>
+          <span className="text-red-400 font-mono font-medium">Toughness 10</span>
+        </div>
+        <div className="flex items-center justify-between">
+          <span className="text-bone">2. Branches</span>
+          <span className="text-red-400 font-medium">Toughness 5</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="MANGROVE_LOG" size={28} />
+        <h3 className="font-pixel text-lg text-canopy m-0">Mangrove Style: Branches → Trunk → Roots</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Canopy first, center trunk, then roots.</p>
+      <div className="flex flex-col gap-2 text-xs">
+        <div className="flex items-center justify-between border-b border-thicket pb-1.5">
+          <span className="text-bone">1. Branches</span>
+          <span className="text-red-400 font-medium">Toughness 25</span>
+        </div>
+        <div className="flex items-center justify-between border-b border-thicket pb-1.5">
+          <span className="text-bone">2. Trunk</span>
+          <span className="text-red-400 font-medium">Toughness 50</span>
+        </div>
+        <div className="flex items-center justify-between">
+          <span className="text-bone">3. Roots</span>
+          <span className="text-red-400 font-medium">Toughness 50</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="HELIX_LOG" size={28} />
+        <h3 className="font-pixel text-lg text-canopy m-0">Helix Style: Beige Logs → Red Logs</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Chop the outer Beige logs first, then the inner Red logs.</p>
+      <div className="flex flex-col gap-2 text-xs">
+        <div className="flex items-center justify-between border-b border-thicket pb-1.5">
+          <span className="text-bone">1. Beige Logs</span>
+          <span className="text-red-400 font-medium">Toughness 150</span>
+        </div>
+        <div className="flex items-center justify-between">
+          <span className="text-bone">2. Red Logs</span>
+          <span className="text-red-400 font-medium">Toughness 150</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+## Mechanics & Penalties
+
+> [!CAUTION]
+> Felling tree parts out of order inflicts an immediate **50% Sweep reduction** on your hit.
+
+- **Thrown Axes Penalty**: Throwing your axe imposes a base **50% Sweep penalty**.
+- **Missile Enchant Mitigation**: Applying the **Missile (I–V)** enchant reduces this thrown axe penalty by **10% per level** (down to 0% penalty at Missile V).
+- **Multiplicative Penalty Stacking**: Out-of-order chops combined with a non-enchanted thrown axe hit reduce your effective Sweep down to **~25% effectiveness**!
+- **Galatea Log Yield Cap**: All Galatea trees cap log yields at **20 extra logs per chop (21 total per chop)**. Sweep past this breakpoint does not yield additional logs on Galatea. Test your effective log yields using the [Sweep Calculator](/calculators/sweep).
+
+## Practical Felling Routine
+
+1. **Fig Trees**: Stand near the center of the trunk. Clear the main trunk column first (Toughness 10), then sweep the outer branch crown (Toughness 5).
+2. **Mangrove Trees**: Ascend to the branch canopy first (Toughness 25). Clear the canopy, drop down to chop the middle trunk (Toughness 50), and complete felling by clearing the roots (Toughness 50).
+3. **Helix Trees (Torrhus Canyon)**: Chop all outer Beige logs first before advancing to the inner Red logs (Toughness 150).
+4. **Felling Bonus**: Always fell the tree completely. Tree Gifts are awarded upon tree death to all participating players who deal $\ge 33\%$ total tree damage.

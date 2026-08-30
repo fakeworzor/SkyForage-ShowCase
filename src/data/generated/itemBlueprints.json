@@ -1,0 +1,554 @@
+{
+  "lastUpdated": 1787577248898,
+  "blueprints": {
+    "TORRHUS_BELT": {
+      "name": "Torrhus Belt",
+      "tier": "EPIC",
+      "category": "BELT",
+      "stats": {
+        "foraging_fortune": 10,
+        "sweep": 2
+      },
+      "gemstone_slots": []
+    },
+    "HELIX_ARMOR_BOOTS": {
+      "name": "Helix Boots",
+      "tier": "EPIC",
+      "category": "BOOTS",
+      "stats": {
+        "health": 85,
+        "defense": 30,
+        "foraging_fortune": 45,
+        "sweep": 20
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        },
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 40
+            },
+            {
+              "type": "COINS",
+              "coins": 100000
+            }
+          ]
+        }
+      ]
+    },
+    "HELIX_ARMOR_CHESTPLATE": {
+      "name": "Helix Chestplate",
+      "tier": "EPIC",
+      "category": "CHESTPLATE",
+      "stats": {
+        "health": 190,
+        "defense": 55,
+        "foraging_fortune": 45,
+        "sweep": 20
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        },
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 40
+            },
+            {
+              "type": "COINS",
+              "coins": 100000
+            }
+          ]
+        }
+      ]
+    },
+    "HELIX_ARMOR_HELMET": {
+      "name": "Helix Helmet",
+      "tier": "EPIC",
+      "category": "HELMET",
+      "stats": {
+        "health": 100,
+        "defense": 35,
+        "foraging_fortune": 45,
+        "sweep": 20
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        },
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 40
+            },
+            {
+              "type": "COINS",
+              "coins": 100000
+            }
+          ]
+        }
+      ]
+    },
+    "HELIX_ARMOR_LEGGINGS": {
+      "name": "Helix Leggings",
+      "tier": "EPIC",
+      "category": "LEGGINGS",
+      "stats": {
+        "health": 165,
+        "defense": 45,
+        "foraging_fortune": 45,
+        "sweep": 20
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        },
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 40
+            },
+            {
+              "type": "COINS",
+              "coins": 100000
+            }
+          ]
+        }
+      ]
+    },
+    "HELIX_CHOPPER": {
+      "name": "Helix Chopper",
+      "tier": "EPIC",
+      "category": "AXE",
+      "stats": {
+        "damage": 75,
+        "sweep": 50,
+        "foraging_fortune": 50,
+        "strength": 25
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        },
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 40
+            },
+            {
+              "type": "COINS",
+              "coins": 100000
+            }
+          ]
+        }
+      ]
+    },
+    "MANGROVE_GRIPPERS": {
+      "name": "Mangrove Grippers",
+      "tier": "RARE",
+      "category": "GLOVES",
+      "stats": {
+        "foraging_fortune": 5,
+        "sweep": 1
+      },
+      "gemstone_slots": []
+    },
+    "MANGROVE_LOCKET": {
+      "name": "Mangrove Locket",
+      "tier": "RARE",
+      "category": "NECKLACE",
+      "stats": {
+        "foraging_fortune": 5,
+        "sweep": 1
+      },
+      "gemstone_slots": []
+    },
+    "MANGROVE_VINE": {
+      "name": "Moonglade Belt",
+      "tier": "RARE",
+      "category": "BELT",
+      "stats": {
+        "foraging_fortune": 5,
+        "sweep": 1
+      },
+      "gemstone_slots": []
+    },
+    "DAVIDS_CLOAK": {
+      "name": "David's Cloak",
+      "tier": "COMMON",
+      "category": "CLOAK",
+      "stats": {
+        "health": 50,
+        "magic_find": 2
+      },
+      "gemstone_slots": []
+    },
+    "CANOPY_LEGGINGS": {
+      "name": "Canopy Pants",
+      "tier": "UNCOMMON",
+      "category": "LEGGINGS",
+      "stats": {
+        "health": 110,
+        "defense": 30,
+        "sweep": 6
+      },
+      "gemstone_slots": []
+    },
+    "CANOPY_HELMET": {
+      "name": "Canopy Mask",
+      "tier": "UNCOMMON",
+      "category": "HELMET",
+      "stats": {
+        "health": 60,
+        "defense": 25,
+        "sweep": 6
+      },
+      "gemstone_slots": []
+    },
+    "CANOPY_CHESTPLATE": {
+      "name": "Canopy Shirt",
+      "tier": "UNCOMMON",
+      "category": "CHESTPLATE",
+      "stats": {
+        "health": 120,
+        "defense": 40,
+        "sweep": 6
+      },
+      "gemstone_slots": []
+    },
+    "CANOPY_BOOTS": {
+      "name": "Canopy Sandals",
+      "tier": "UNCOMMON",
+      "category": "BOOTS",
+      "stats": {
+        "health": 50,
+        "defense": 20,
+        "sweep": 6
+      },
+      "gemstone_slots": []
+    },
+    "FIG_CHESTPLATE": {
+      "name": "Figmail",
+      "tier": "RARE",
+      "category": "CHESTPLATE",
+      "stats": {
+        "health": 160,
+        "defense": 45,
+        "foraging_fortune": 30,
+        "sweep": 10
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        }
+      ]
+    },
+    "FIG_HELMET": {
+      "name": "Fig Cap",
+      "tier": "RARE",
+      "category": "HELMET",
+      "stats": {
+        "health": 80,
+        "defense": 30,
+        "foraging_fortune": 30,
+        "sweep": 10
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        }
+      ]
+    },
+    "FIG_LEGGINGS": {
+      "name": "Fig Trousers",
+      "tier": "RARE",
+      "category": "LEGGINGS",
+      "stats": {
+        "health": 140,
+        "defense": 35,
+        "foraging_fortune": 30,
+        "sweep": 10
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        }
+      ]
+    },
+    "FIG_BOOTS": {
+      "name": "Fig Striders",
+      "tier": "RARE",
+      "category": "BOOTS",
+      "stats": {
+        "health": 65,
+        "defense": 25,
+        "foraging_fortune": 30,
+        "sweep": 10
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        }
+      ]
+    },
+    "DECENT_AXE": {
+      "name": "Decent Axe",
+      "tier": "RARE",
+      "category": "AXE",
+      "stats": {
+        "FORAGING_FORTUNE": 5,
+        "SWEEP": 24,
+        "damage": 20
+      },
+      "gemstone_slots": []
+    },
+    "SERIOUSLY_DAMAGED_AXE": {
+      "name": "Seriously Damaged Axe",
+      "tier": "UNCOMMON",
+      "category": "AXE",
+      "stats": {
+        "FORAGING_FORTUNE": 5,
+        "SWEEP": 10,
+        "damage": 10
+      },
+      "gemstone_slots": []
+    },
+    "TREECAPITATOR_AXE": {
+      "name": "Treecapitator",
+      "tier": "EPIC",
+      "category": "AXE",
+      "stats": {
+        "sweep": 25
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        },
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 40
+            },
+            {
+              "type": "COINS",
+              "coins": 100000
+            }
+          ]
+        }
+      ]
+    },
+    "FIG_AXE": {
+      "name": "Fig Hew",
+      "tier": "UNCOMMON",
+      "category": "AXE",
+      "stats": {
+        "damage": 30,
+        "sweep": 15,
+        "foraging_fortune": 20,
+        "strength": 10
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        }
+      ]
+    },
+    "FIGSTONE_AXE": {
+      "name": "Figstone Splitter",
+      "tier": "RARE",
+      "category": "AXE",
+      "stats": {
+        "damage": 50,
+        "sweep": 25,
+        "foraging_fortune": 35,
+        "strength": 15
+      },
+      "gemstone_slots": [
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 20
+            },
+            {
+              "type": "COINS",
+              "coins": 50000
+            }
+          ]
+        },
+        {
+          "slot_type": "CITRINE",
+          "costs": [
+            {
+              "type": "ITEM",
+              "item_id": "FINE_CITRINE_GEM",
+              "amount": 40
+            },
+            {
+              "type": "COINS",
+              "coins": 100000
+            }
+          ]
+        }
+      ]
+    },
+    "SAFARI_BELT": {
+      "name": "Safari Belt",
+      "tier": "COMMON",
+      "category": "BELT",
+      "stats": {},
+      "gemstone_slots": []
+    }
+  },
+  "missing": [
+    "SPRUCE_AXE",
+    "PARK_HELMET",
+    "PARK_CHESTPLATE",
+    "PARK_LEGGINGS",
+    "PARK_BOOTS"
+  ]
+}

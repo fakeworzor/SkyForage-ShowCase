@@ -1,0 +1,103 @@
+import ItemIcon from "@/components/ui/ItemIcon";
+
+export const metadata = {
+  title: "Galatea & Torrhus Canyon Progression",
+  description:
+    "The island loop: Fig trees, Mangroves, Helix trees, Tree Gifts, Forest & Desert Whispers and Foraging cap 57.",
+  category: "galatea",
+  updatedFor: "0.27.0.24",
+  order: 1,
+};
+
+# Galatea & Torrhus Canyon Progression
+
+Galatea is the primary foraging zone introduced in the Foraging Update, accessible via Minecraft **1.21.5+** client. It features three primary zones—**Moonglade Marsh**, **Murkwater Loch**, and **Torrhus Canyon**—with tree Toughness demands scaling from **10** to **150**.
+
+<div className="grid md:grid-cols-3 gap-6 my-6 not-prose">
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="FIG_LOG" size={32} />
+        <h3 className="font-pixel text-xl text-canopy m-0">Fig Trees</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Starting point on Galatea (upper Moonglade Marsh).</p>
+      <ul className="text-xs text-fog space-y-2 list-none p-0 m-0">
+        <li><strong>Style:</strong> <span className="text-canopy font-medium">Trunk → Branches</span></li>
+        <li><strong>Toughness:</strong> Trunk <span className="text-red-400 font-mono font-medium">10</span>, Branches <span className="text-red-400 font-mono font-medium">5</span></li>
+        <li><strong>Drops:</strong> Fig Logs & **Tree Gifts**</li>
+      </ul>
+      <p className="text-xs text-sap mt-4 mb-0"><strong>Goal:</strong> ~20 Sweep to clear comfortably. Fig IX collection (150k logs) unlocks +1 Foraging Level Cap.</p>
+    </div>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="MANGROVE_LOG" size={32} />
+        <h3 className="font-pixel text-xl text-canopy m-0">Mangrove Trees</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Located in the Murkwater Loch zone.</p>
+      <ul className="text-xs text-fog space-y-2 list-none p-0 m-0">
+        <li><strong>Style:</strong> <span className="text-canopy font-medium">Branches → Trunk → Roots</span></li>
+        <li><strong>Toughness:</strong> Branches <span className="text-red-400 font-mono font-medium">25</span>, Trunk/Roots <span className="text-red-400 font-mono font-medium">50</span></li>
+        <li><strong>Drops:</strong> Mangrove Logs & **Tree Gifts**</li>
+      </ul>
+      <p className="text-xs text-sap mt-4 mb-0"><strong>Goal:</strong> 50 Sweep entry requirement. Mangrove IX (150k logs) unlocks +1 Foraging Level Cap.</p>
+    </div>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="HELIX_LOG" size={32} />
+        <h3 className="font-pixel text-xl text-canopy m-0">Helix Trees</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Endgame trees located in Torrhus Canyon.</p>
+      <ul className="text-xs text-fog space-y-2 list-none p-0 m-0">
+        <li><strong>Style:</strong> <span className="text-canopy font-medium">Beige Logs → Red Logs</span></li>
+        <li><strong>Toughness:</strong> <span className="text-red-400 font-mono font-medium">150</span></li>
+        <li><strong>Drops:</strong> Helix Logs & **Helix Tree Gifts**</li>
+      </ul>
+      <p className="text-xs text-sap mt-4 mb-0"><strong>Goal:</strong> High Sweep requirement. Helix IX (250k logs) unlocks +1 Foraging Level Cap.</p>
+    </div>
+  </div>
+</div>
+
+> [!WARNING]
+> Cutting parts out of order on Galatea applies a massive **50% Sweep penalty** on your hits. Refer to the [Tree Styles](/guides/tree-styles) guide for exact chop order rules.
+
+> [!IMPORTANT]
+> **Galatea Log Yield Cap**: As of the 2026-08-24 Sweep rework, Sweep log yields on Galatea trees **cap at 20 extra logs (21 total per chop)**. Sweep stats past this cap do not yield additional logs on Galatea. Use the [Sweep Calculator](/calculators/sweep) to check your breakpoints.
+
+## The Economy & Dual Whispers Loop
+
+The progression cycle revolves around felling trees, gathering dual Whispers, and raising your level cap to **57**:
+
+1. **Tree Gifts**: Awarded when a tree is completely felled (participating players who deal $\ge 33\%$ tree damage earn full rewards).
+2. **Dual Whisper Currency**:
+   - **Forest Whispers**: Earned from Fig and Mangrove Tree Gifts (used for HOTF Tiers 1–3).
+   - **Desert Whispers**: Earned from Helix Tree Gifts in Torrhus Canyon (used for HOTF Tiers 4–8).
+3. **Heart of the Forest (HOTF Tier 8)**: Spend Whispers into HOTF perk levels to increase your <span className="text-canopy font-medium">Sweep</span>, <span className="text-sap font-medium">Fortune</span>, <span className="text-canopy font-medium">Timber</span>, and <span className="text-whisper font-medium">Whisper yields</span>.
+4. **Level Cap Unlocks (Level 50 → 57)**:
+   - Unlock **Log IX Collections** (Fig 150k, Mangrove 150k, Helix 250k) for +3 Level Caps.
+   - Complete **Agatha's & Miria's Starlyn Contests** (Milestones 4 & 5) for +4 Level Caps.
+
+## Collections & Contest XP Returns
+
+Log collections unlock critical gear recipes and level cap boosts:
+- **Fig Log IX** (150k logs) → Unlocks Figstone Splitter recipe + 1 Level Cap.
+- **Mangrove Log IX** (150k logs) → Unlocks Mangrove equipment recipes + 1 Level Cap.
+- **Helix Log IX** (250k logs) → Unlocks Helix Chopper & Helix Armor recipes + 1 Level Cap.
+
+Starlyn Contests held by Agatha and Miria award scaleable Foraging XP based on placement tier:
+- COMMON: 15,000 XP
+- RARE: 45,000 XP
+- EPIC: 60,000 XP
+- LEGENDARY+: 75,000 XP
+
+## SkyForage Tools Integration
+
+- **[Sweep Calculator](/calculators/sweep)**: Test your Sweep against tree Toughness (10, 50, 150) and check Galatea log yield caps.
+- **[Profit Calculator](/calculators/profit)**: Compare raw vs enchanted bazaar prices and calculate Tree Gift loot returns.
+- **[XP Calculator](/calculators/xp)**: Plan your time and Starlyn contest requirements to reach Level 57.
+- **[Heart of the Forest Planner](/player)**: Model your HOTF tree progression across both Forest and Desert Whisper pools.

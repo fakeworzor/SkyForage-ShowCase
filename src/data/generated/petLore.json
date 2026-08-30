@@ -1,0 +1,1541 @@
+{
+  "source": "https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO",
+  "templates": {
+    "MONKEY": {
+      "COMMON": {
+        "displayname": "§7[Lvl {LVL}] §fMonkey",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Treeborn",
+          "§7Grants §a+{0} §6 Foraging Fortune§7,",
+          "§7which increases your chance at",
+          "§7double logs.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON"
+        ]
+      },
+      "UNCOMMON": {
+        "displayname": "§7[Lvl {LVL}] §aMonkey",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Treeborn",
+          "§7Grants §a+{0} §6 Foraging Fortune§7,",
+          "§7which increases your chance at",
+          "§7double logs.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON"
+        ]
+      },
+      "RARE": {
+        "displayname": "§7[Lvl {LVL}] §9Monkey",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Treeborn",
+          "§7Grants §a+{0} §6 Foraging Fortune§7,",
+          "§7which increases your chance at",
+          "§7double logs.",
+          "",
+          "§6Vine Swing",
+          "§7Grants §f{1}5 Speed §7while in §aThe Park§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE"
+        ]
+      },
+      "EPIC": {
+        "displayname": "§7[Lvl {LVL}] §5Monkey",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Treeborn",
+          "§7Grants §a+{0} §6 Foraging Fortune§7,",
+          "§7which increases your chance at",
+          "§7double logs.",
+          "",
+          "§6Vine Swing",
+          "§7Grants §f{1}5 Speed §7while in §aThe Park§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§5§lEPIC"
+        ]
+      },
+      "LEGENDARY": {
+        "displayname": "§7[Lvl {LVL}] §6Monkey",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Treeborn",
+          "§7Grants §a+{0} §6 Foraging Fortune§7,",
+          "§7which increases your chance at",
+          "§7double logs.",
+          "",
+          "§6Vine Swing",
+          "§7Grants §f{1} Speed §7while in §aThe Park§7.",
+          "",
+          "§6Evolved Axes",
+          "§7Grants §2+{2} Sweep §7while in §aThe Park§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§6§lLEGENDARY"
+        ]
+      }
+    },
+    "FROG": {
+      "COMMON": {
+        "displayname": "§7[Lvl {LVL}] §fFrog",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Speed: §f+{SPEED}",
+          "§7Fishing Speed: §b+{FISHING_SPEED}",
+          "§7Respiration: §3+{RESPIRATION}",
+          "§7Sweep: §2+{SWEEP}",
+          "",
+          "§6Hop",
+          "§7Grants §6{0} Foraging Fortune §7for",
+          "§e20 §7seconds every time you jump.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON"
+        ]
+      },
+      "UNCOMMON": {
+        "displayname": "§7[Lvl {LVL}] §aFrog",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Speed: §f+{SPEED}",
+          "§7Fishing Speed: §b+{FISHING_SPEED}",
+          "§7Respiration: §3+{RESPIRATION}",
+          "§7Sweep: §2+{SWEEP}",
+          "",
+          "§6Hop",
+          "§7Grants §6{0} Foraging Fortune §7for",
+          "§e20 §7seconds every time you jump.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON"
+        ]
+      },
+      "RARE": {
+        "displayname": "§7[Lvl {LVL}] §9Frog",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Speed: §f+{SPEED}",
+          "§7Fishing Speed: §b+{FISHING_SPEED}",
+          "§7Respiration: §3+{RESPIRATION}",
+          "§7Sweep: §2+{SWEEP}",
+          "",
+          "§6Hop",
+          "§7Grants §6{0} Foraging Fortune §7for",
+          "§e20 §7seconds every time you jump.",
+          "",
+          "§6Happy Tree Friends",
+          "§7Grants §6{1} Foraging Fortune §7for",
+          "§7every other §2Frog Pet §7on the island,",
+          "§7up to §b10 §7frogs.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE"
+        ]
+      },
+      "EPIC": {
+        "displayname": "§7[Lvl {LVL}] §5Frog",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Speed: §f+{SPEED}",
+          "§7Fishing Speed: §b+{FISHING_SPEED}",
+          "§7Respiration: §3+{RESPIRATION}",
+          "§7Sweep: §2+{SWEEP}",
+          "",
+          "§6Hop",
+          "§7Grants §6{0} Foraging Fortune §7for",
+          "§e20 §7seconds every time you jump.",
+          "",
+          "§6Happy Tree Friends",
+          "§7Grants §6{1} Foraging Fortune §7for",
+          "§7every other §2Frog Pet §7on the island,",
+          "§7up to §b10 §7frogs.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§5§lEPIC"
+        ]
+      },
+      "LEGENDARY": {
+        "displayname": "§7[Lvl {LVL}] §6Frog",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Speed: §f+{SPEED}",
+          "§7Fishing Speed: §b+{FISHING_SPEED}",
+          "§7Respiration: §3+{RESPIRATION}",
+          "§7Sweep: §2+{SWEEP}",
+          "",
+          "§6Hop",
+          "§7Grants §6{0} Foraging Fortune §7for",
+          "§e20 §7seconds every time you jump.",
+          "",
+          "§6Happy Tree Friends",
+          "§7Grants §6{1} Foraging Fortune §7for",
+          "§7every other §2Frog Pet §7on the island,",
+          "§7up to §b10 §7frogs.",
+          "",
+          "§6Hunting Enjoyer",
+          "§7Increases your chance of fishing up",
+          "§9Water Shards §7by §a{2}% §7while on",
+          "§2Foraging Islands§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§6§lLEGENDARY"
+        ]
+      },
+      "MYTHIC": {
+        "displayname": "§7[Lvl {LVL}] §dFrog",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Speed: §f+{SPEED}",
+          "§7Fishing Speed: §b+{FISHING_SPEED}",
+          "§7Trophy Chance: §6+{TROPHY_CHANCE}%",
+          "§7Respiration: §3+{RESPIRATION}",
+          "§7Sweep: §2+{SWEEP}",
+          "",
+          "§6Hop",
+          "§7Grants §6{0} Foraging Fortune §7for",
+          "§e20 §7seconds every time you jump.",
+          "",
+          "§6Happy Tree Friends",
+          "§7Grants §6{1} Foraging Fortune §7and",
+          "§b{2} Fishing Speed §7for every",
+          "§7other §2Frog Pet §7on the island, up to",
+          "§b10 §7frogs.",
+          "",
+          "§6Hunting Enjoyer",
+          "§7Increases your chance of fishing up",
+          "§9Water Shards §7by §a{3}% §7while on",
+          "§2Foraging Islands§7.",
+          "",
+          "§6Home Sweet Home",
+          "§7Increases your chance of catching",
+          "§6§lGOLD §7and §b§lDIAMOND §2Trophy Frogs",
+          "§7by §a{4}%§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§d§lMYTHIC"
+        ]
+      }
+    },
+    "SLOTH": {
+      "COMMON": {
+        "displayname": "§7[Lvl {LVL}] §fSloth",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Sweep: §2+{SWEEP}",
+          "§7Foraging Fortune: §6+{FORAGING_FORTUNE}",
+          "",
+          "§6Slow Start",
+          "§7Every §a60s§7, your next cut gains",
+          "§2+{0} Sweep §7and §6+{1} Foraging",
+          "§6Fortune§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON"
+        ]
+      },
+      "UNCOMMON": {
+        "displayname": "§7[Lvl {LVL}] §aSloth",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Sweep: §2+{SWEEP}",
+          "§7Foraging Fortune: §6+{FORAGING_FORTUNE}",
+          "",
+          "§6Slow Start",
+          "§7Every §a60s§7, your next cut gains",
+          "§2+{0} Sweep §7and §6+{1} Foraging",
+          "§6Fortune§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON"
+        ]
+      },
+      "RARE": {
+        "displayname": "§7[Lvl {LVL}] §9Sloth",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Sweep: §2+{SWEEP}",
+          "§7Foraging Fortune: §6+{FORAGING_FORTUNE}",
+          "",
+          "§6Slow Start",
+          "§7Every §a60s§7, your next cut gains",
+          "§2+{0} Sweep §7and §6+{1} Foraging",
+          "§6Fortune§7.",
+          "",
+          "§6Stronk Arm",
+          "§7Gains §2+{2} Sweep §7and §6+{3}",
+          "§6Foraging Fortune §7on §2Axe §7throws.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE"
+        ]
+      },
+      "EPIC": {
+        "displayname": "§7[Lvl {LVL}] §5Sloth",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Sweep: §2+{SWEEP}",
+          "§7Foraging Fortune: §6+{FORAGING_FORTUNE}",
+          "",
+          "§6Slow Start",
+          "§7Every §a60s§7, your next cut gains",
+          "§2+{0} Sweep §7and §6+{1} Foraging",
+          "§6Fortune§7.",
+          "",
+          "§6Stronk Arm",
+          "§7Gains §2+{2} Sweep §7and §6+{3}",
+          "§6Foraging Fortune §7on §2Axe §7throws.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§5§lEPIC"
+        ]
+      },
+      "LEGENDARY": {
+        "displayname": "§7[Lvl {LVL}] §6Sloth",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Sweep: §2+{SWEEP}",
+          "§7Foraging Fortune: §6+{FORAGING_FORTUNE}",
+          "",
+          "§6Slow Start",
+          "§7Every §a60s§7, your next cut gains",
+          "§2+{0} Sweep §7and §6+{1} Foraging",
+          "§6Fortune§7.",
+          "",
+          "§6Stronk Arm",
+          "§7Gains §2+{2} Sweep §7and §6+{3}",
+          "§6Foraging Fortune §7on §2Axe §7throws.",
+          "",
+          "§6Starlyn's Favorite",
+          "§7Cutting §aTrees §7give §a+{4}% §7more points",
+          "§7towards §dStarlyn Contests§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§6§lLEGENDARY"
+        ]
+      }
+    },
+    "JADE_DRAGON": {
+      "LEGENDARY": {
+        "displayname": "§7[Lvl {LVL}] §6Jade Dragon",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Magic Find: §a+{MAGIC_FIND}",
+          "§7Foraging Fortune: §a+{FORAGING_FORTUNE}",
+          "",
+          "§6Forest Power",
+          "§7Adds §c{0}❁ Strength §7and §f{1}✦",
+          "§fSpeed §7to all your Axes.",
+          "",
+          "§6Jade Scale",
+          "§7Grants §615☘ Foraging Fortune §7and",
+          "§24∮ Sweep §7for every digit in your",
+          "§aMangrove Collection§7.",
+          "§8(Max 10M collection)",
+          "",
+          "§6Dragon's Pride",
+          "§7Grants §61☘ Foraging Fortune §7per §25∮",
+          "§2Sweep§7.",
+          "",
+          "§6Apex Predator",
+          "§7Increase your total §2∮ Sweep §7by",
+          "§20.1% §7for every Maxed out Attribute",
+          "§7you unlocked.",
+          "",
+          "§6Symbiosis",
+          "§7If you own a level §a200 Jade Dragon§7,",
+          "§7grants §6+4☘ Foraging Fortune §7for",
+          "§7every other unique maxed Foraging",
+          "§7Pet that you own.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§6§lLEGENDARY"
+        ]
+      }
+    },
+    "OCELOT": {
+      "COMMON": {
+        "displayname": "§7[Lvl {LVL}] §fOcelot",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Foraging Wisdom Boost",
+          "§7Grants §3+{0}☯ Foraging Wisdom§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON"
+        ]
+      },
+      "UNCOMMON": {
+        "displayname": "§7[Lvl {LVL}] §aOcelot",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Foraging Wisdom Boost",
+          "§7Grants §3+{0}☯ Foraging Wisdom§7.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON"
+        ]
+      },
+      "RARE": {
+        "displayname": "§7[Lvl {LVL}] §9Ocelot",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Foraging Wisdom Boost",
+          "§7Grants §3+{0}☯ Foraging Wisdom§7.",
+          "",
+          "§6Tree Hugger",
+          "§7Foraging minions work §a{1}% §7faster",
+          "§7while on your island",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE"
+        ]
+      },
+      "EPIC": {
+        "displayname": "§7[Lvl {LVL}] §5Ocelot",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Foraging Wisdom Boost",
+          "§7Grants §3+{0}☯ Foraging Wisdom§7.",
+          "",
+          "§6Tree Hugger",
+          "§7Foraging minions work §a{1}% §7faster",
+          "§7while on your island",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§5§lEPIC"
+        ]
+      },
+      "LEGENDARY": {
+        "displayname": "§7[Lvl {LVL}] §6Ocelot",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Foraging Wisdom Boost",
+          "§7Grants §3+{0}☯ Foraging Wisdom§7.",
+          "",
+          "§6Tree Hugger",
+          "§7Foraging minions work §a{1}% §7faster",
+          "§7while on your island",
+          "",
+          "§6Tree Essence",
+          "§7Gain a §a{2}% §7chance to get exp from",
+          "§7breaking a log",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§6§lLEGENDARY"
+        ]
+      }
+    },
+    "GIRAFFE": {
+      "COMMON": {
+        "displayname": "§7[Lvl {LVL}] §fGiraffe",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Health: §c+{HEALTH}",
+          "§7Crit Chance: §9+{CRIT_CHANCE}%",
+          "§7Swing Range: §e+{SWING_RANGE}",
+          "",
+          "§6Good Heart",
+          "§7Grants §c+{0} Health Regen",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON"
+        ]
+      },
+      "UNCOMMON": {
+        "displayname": "§7[Lvl {LVL}] §aGiraffe",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Health: §c+{HEALTH}",
+          "§7Crit Chance: §9+{CRIT_CHANCE}%",
+          "§7Swing Range: §e+{SWING_RANGE}",
+          "",
+          "§6Good Heart",
+          "§7Grants §c+{0} Health Regen",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON"
+        ]
+      },
+      "RARE": {
+        "displayname": "§7[Lvl {LVL}] §9Giraffe",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Health: §c+{HEALTH}",
+          "§7Crit Chance: §9+{CRIT_CHANCE}%",
+          "§7Swing Range: §e+{SWING_RANGE}",
+          "",
+          "§6Good Heart",
+          "§7Grants §c+{0} Health Regen",
+          "",
+          "§6Higher Ground",
+          "§7Increases your §9 Crit Damage §7and",
+          "§c Strength §7by §c{1}% §7for every",
+          "§e0.1 Swing Range §7over §e3 §7(up to",
+          "§e6§7)",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE"
+        ]
+      },
+      "EPIC": {
+        "displayname": "§7[Lvl {LVL}] §5Giraffe",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Health: §c+{HEALTH}",
+          "§7Crit Chance: §9+{CRIT_CHANCE}%",
+          "§7Swing Range: §e+{SWING_RANGE}",
+          "",
+          "§6Good Heart",
+          "§7Grants §c+{0} Health Regen",
+          "",
+          "§6Higher Ground",
+          "§7Increases your §9 Crit Damage §7and",
+          "§c Strength §7by §c{1}% §7for every",
+          "§e0.1 Swing Range §7over §e3 §7(up to",
+          "§e6§7)",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§5§lEPIC"
+        ]
+      },
+      "LEGENDARY": {
+        "displayname": "§7[Lvl {LVL}] §6Giraffe",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Health: §c+{HEALTH}",
+          "§7Crit Chance: §9+{CRIT_CHANCE}%",
+          "§7Swing Range: §e+{SWING_RANGE}",
+          "",
+          "§6Good Heart",
+          "§7Grants §c+{0} Health Regen",
+          "",
+          "§6Higher Ground",
+          "§7Increases your §9 Crit Damage §7and",
+          "§c Strength §7by §c{1}% §7for every",
+          "§e0.1 Swing Range §7over §e3 §7(up to",
+          "§e6§7)",
+          "",
+          "§6Long Neck",
+          "§7Increases your melee damage by",
+          "§c{2}% §7if you are more than 3 blocks",
+          "§7away from the target",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§6§lLEGENDARY"
+        ]
+      }
+    },
+    "LION": {
+      "COMMON": {
+        "displayname": "§7[Lvl {LVL}] §fLion",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Primal Force",
+          "§7Adds §c+{0}  Damage §7and §c+{1} ",
+          "§cStrength §7to your weapons.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON"
+        ]
+      },
+      "UNCOMMON": {
+        "displayname": "§7[Lvl {LVL}] §aLion",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Primal Force",
+          "§7Adds §c+{0}  Damage §7and §c+{1} ",
+          "§cStrength §7to your weapons.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON"
+        ]
+      },
+      "RARE": {
+        "displayname": "§7[Lvl {LVL}] §9Lion",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Primal Force",
+          "§7Adds §c+{0}  Damage §7and §c+{1} ",
+          "§cStrength §7to your weapons.",
+          "",
+          "§6First Pounce",
+          "§7First Strike, Triple-Strike, and",
+          "§d§lCombo §7are §a{2}% §7more effective.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE"
+        ]
+      },
+      "EPIC": {
+        "displayname": "§7[Lvl {LVL}] §5Lion",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Primal Force",
+          "§7Adds §c+{0}  Damage §7and §c+{1} ",
+          "§cStrength §7to your weapons.",
+          "",
+          "§6First Pounce",
+          "§7First Strike, Triple-Strike, and",
+          "§d§lCombo §7are §a{2}% §7more effective.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§5§lEPIC"
+        ]
+      },
+      "LEGENDARY": {
+        "displayname": "§7[Lvl {LVL}] §6Lion",
+        "lore": [
+          "§8Foraging Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Primal Force",
+          "§7Adds §c+{0}  Damage §7and §c+{1} ",
+          "§cStrength §7to your weapons.",
+          "",
+          "§6First Pounce",
+          "§7First Strike, Triple-Strike, and",
+          "§d§lCombo §7are §a{2}% §7more effective.",
+          "",
+          "§6King of the Jungle",
+          "§7Deal §c+{3}%  Damage §7against mobs",
+          "§7that have attacked you.",
+          "",
+          "§eRight-click to add this pet to your pet menu!",
+          "",
+          "§6§lLEGENDARY"
+        ]
+      }
+    }
+  },
+  "nums": {
+    "MONKEY": {
+      "COMMON": {
+        "1": {
+          "otherNums": [
+            0.4
+          ],
+          "statNums": {
+            "INTELLIGENCE": 0.5,
+            "SPEED": 0.2
+          }
+        },
+        "100": {
+          "otherNums": [
+            40
+          ],
+          "statNums": {
+            "INTELLIGENCE": 50,
+            "SPEED": 20
+          }
+        }
+      },
+      "UNCOMMON": {
+        "1": {
+          "otherNums": [
+            0.5
+          ],
+          "statNums": {
+            "INTELLIGENCE": 0.5,
+            "SPEED": 0.2
+          }
+        },
+        "100": {
+          "otherNums": [
+            50
+          ],
+          "statNums": {
+            "INTELLIGENCE": 50,
+            "SPEED": 20
+          }
+        }
+      },
+      "RARE": {
+        "1": {
+          "otherNums": [
+            0.5,
+            0.8
+          ],
+          "statNums": {
+            "INTELLIGENCE": 0.5,
+            "SPEED": 0.2
+          }
+        },
+        "100": {
+          "otherNums": [
+            50,
+            75
+          ],
+          "statNums": {
+            "INTELLIGENCE": 50,
+            "SPEED": 20
+          }
+        }
+      },
+      "EPIC": {
+        "1": {
+          "otherNums": [
+            0.6,
+            1
+          ],
+          "statNums": {
+            "INTELLIGENCE": 0.5,
+            "SPEED": 0.2
+          }
+        },
+        "100": {
+          "otherNums": [
+            60,
+            100
+          ],
+          "statNums": {
+            "INTELLIGENCE": 50,
+            "SPEED": 20
+          }
+        }
+      },
+      "LEGENDARY": {
+        "1": {
+          "otherNums": [
+            0.6,
+            1,
+            0.1
+          ],
+          "statNums": {
+            "INTELLIGENCE": 0.5,
+            "SPEED": 0.2
+          }
+        },
+        "100": {
+          "otherNums": [
+            60,
+            100,
+            10
+          ],
+          "statNums": {
+            "INTELLIGENCE": 50,
+            "SPEED": 20
+          }
+        }
+      }
+    },
+    "FROG": {
+      "COMMON": {
+        "1": {
+          "otherNums": [
+            0.8
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FISHING_SPEED": 0.4,
+            "RESPIRATION": 0.1,
+            "SWEEP": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            40
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FISHING_SPEED": 40,
+            "RESPIRATION": 10,
+            "SWEEP": 10
+          }
+        }
+      },
+      "UNCOMMON": {
+        "1": {
+          "otherNums": [
+            1.19
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FISHING_SPEED": 0.4,
+            "RESPIRATION": 0.1,
+            "SWEEP": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            60
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FISHING_SPEED": 40,
+            "RESPIRATION": 10,
+            "SWEEP": 10
+          }
+        }
+      },
+      "RARE": {
+        "1": {
+          "otherNums": [
+            1.19,
+            0.15
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FISHING_SPEED": 0.4,
+            "RESPIRATION": 0.1,
+            "SWEEP": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            60,
+            5
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FISHING_SPEED": 40,
+            "RESPIRATION": 10,
+            "SWEEP": 10
+          }
+        }
+      },
+      "EPIC": {
+        "1": {
+          "otherNums": [
+            1.59,
+            0.2
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FISHING_SPEED": 0.4,
+            "RESPIRATION": 0.1,
+            "SWEEP": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            80,
+            10
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FISHING_SPEED": 40,
+            "RESPIRATION": 10,
+            "SWEEP": 10
+          }
+        }
+      },
+      "LEGENDARY": {
+        "1": {
+          "otherNums": [
+            1.59,
+            0.2,
+            1
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FISHING_SPEED": 0.4,
+            "RESPIRATION": 0.1,
+            "SWEEP": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            80,
+            10,
+            50
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FISHING_SPEED": 40,
+            "RESPIRATION": 10,
+            "SWEEP": 10
+          }
+        }
+      },
+      "MYTHIC": {
+        "1": {
+          "otherNums": [
+            1.59,
+            0.2,
+            0.12,
+            1,
+            0.2
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FISHING_SPEED": 0.4,
+            "TROPHY_CHANCE": 0.05,
+            "RESPIRATION": 0.1,
+            "SWEEP": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            80,
+            10,
+            2,
+            50,
+            10
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FISHING_SPEED": 40,
+            "TROPHY_CHANCE": 5,
+            "RESPIRATION": 10,
+            "SWEEP": 10
+          }
+        }
+      }
+    },
+    "SLOTH": {
+      "COMMON": {
+        "1": {
+          "otherNums": [
+            0.15,
+            0.3
+          ],
+          "statNums": {
+            "SWEEP": 0.25,
+            "FORAGING_FORTUNE": 0.25
+          }
+        },
+        "100": {
+          "otherNums": [
+            15,
+            30
+          ],
+          "statNums": {
+            "SWEEP": 25,
+            "FORAGING_FORTUNE": 25
+          }
+        }
+      },
+      "UNCOMMON": {
+        "1": {
+          "otherNums": [
+            0.2,
+            0.4
+          ],
+          "statNums": {
+            "SWEEP": 0.25,
+            "FORAGING_FORTUNE": 0.25
+          }
+        },
+        "100": {
+          "otherNums": [
+            20,
+            40
+          ],
+          "statNums": {
+            "SWEEP": 25,
+            "FORAGING_FORTUNE": 25
+          }
+        }
+      },
+      "RARE": {
+        "1": {
+          "otherNums": [
+            0.2,
+            0.4,
+            0.2,
+            0.5
+          ],
+          "statNums": {
+            "SWEEP": 0.25,
+            "FORAGING_FORTUNE": 0.25
+          }
+        },
+        "100": {
+          "otherNums": [
+            20,
+            40,
+            20,
+            50
+          ],
+          "statNums": {
+            "SWEEP": 25,
+            "FORAGING_FORTUNE": 25
+          }
+        }
+      },
+      "EPIC": {
+        "1": {
+          "otherNums": [
+            0.25,
+            0.5,
+            0.4,
+            1
+          ],
+          "statNums": {
+            "SWEEP": 0.25,
+            "FORAGING_FORTUNE": 0.25
+          }
+        },
+        "100": {
+          "otherNums": [
+            25,
+            50,
+            40,
+            100
+          ],
+          "statNums": {
+            "SWEEP": 25,
+            "FORAGING_FORTUNE": 25
+          }
+        }
+      },
+      "LEGENDARY": {
+        "1": {
+          "otherNums": [
+            0.25,
+            0.5,
+            0.4,
+            1,
+            0.2
+          ],
+          "statNums": {
+            "SWEEP": 0.25,
+            "FORAGING_FORTUNE": 0.25
+          }
+        },
+        "100": {
+          "otherNums": [
+            25,
+            50,
+            40,
+            100,
+            20
+          ],
+          "statNums": {
+            "SWEEP": 25,
+            "FORAGING_FORTUNE": 25
+          }
+        }
+      }
+    },
+    "JADE_DRAGON": {
+      "LEGENDARY": {
+        "1": {
+          "otherNums": [
+            75.25,
+            37.62
+          ],
+          "statNums": {
+            "FORAGING_FORTUNE": 25,
+            "STRENGTH": 25,
+            "MAGIC_FIND": 5
+          }
+        },
+        "100": {
+          "otherNums": [
+            100,
+            50
+          ],
+          "statNums": {
+            "FORAGING_FORTUNE": 50,
+            "STRENGTH": 50,
+            "MAGIC_FIND": 10
+          }
+        },
+        "stats_levelling_curve": "101:200:1"
+      }
+    },
+    "OCELOT": {
+      "COMMON": {
+        "1": {
+          "otherNums": [
+            0.2
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FEROCITY": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            20
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FEROCITY": 10
+          }
+        }
+      },
+      "UNCOMMON": {
+        "1": {
+          "otherNums": [
+            0.2
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FEROCITY": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            25
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FEROCITY": 10
+          }
+        }
+      },
+      "RARE": {
+        "1": {
+          "otherNums": [
+            0.2,
+            0.2
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FEROCITY": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            25,
+            25
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FEROCITY": 10
+          }
+        }
+      },
+      "EPIC": {
+        "1": {
+          "otherNums": [
+            0.3,
+            0.3
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FEROCITY": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            30,
+            30
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FEROCITY": 10
+          }
+        }
+      },
+      "LEGENDARY": {
+        "1": {
+          "otherNums": [
+            0.3,
+            0.3,
+            0.3
+          ],
+          "statNums": {
+            "SPEED": 0.5,
+            "FEROCITY": 0.1
+          }
+        },
+        "100": {
+          "otherNums": [
+            30,
+            30,
+            30
+          ],
+          "statNums": {
+            "SPEED": 50,
+            "FEROCITY": 10
+          }
+        }
+      }
+    },
+    "GIRAFFE": {
+      "COMMON": {
+        "1": {
+          "otherNums": [
+            1.99
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 0.05,
+            "HEALTH": 1,
+            "SWING_RANGE": 0.01
+          }
+        },
+        "100": {
+          "otherNums": [
+            100
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 5,
+            "HEALTH": 100,
+            "SWING_RANGE": 1
+          }
+        }
+      },
+      "UNCOMMON": {
+        "1": {
+          "otherNums": [
+            2.99
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 0.05,
+            "HEALTH": 1,
+            "SWING_RANGE": 0.01
+          }
+        },
+        "100": {
+          "otherNums": [
+            150
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 5,
+            "HEALTH": 100,
+            "SWING_RANGE": 1
+          }
+        }
+      },
+      "RARE": {
+        "1": {
+          "otherNums": [
+            2.99,
+            0.0015
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 0.05,
+            "HEALTH": 1,
+            "SWING_RANGE": 0.01
+          }
+        },
+        "100": {
+          "otherNums": [
+            150,
+            0.15
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 5,
+            "HEALTH": 100,
+            "SWING_RANGE": 1
+          }
+        }
+      },
+      "EPIC": {
+        "1": {
+          "otherNums": [
+            3.98,
+            0.0015
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 0.05,
+            "HEALTH": 1,
+            "SWING_RANGE": 0.01
+          }
+        },
+        "100": {
+          "otherNums": [
+            200,
+            0.15
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 5,
+            "HEALTH": 100,
+            "SWING_RANGE": 1
+          }
+        }
+      },
+      "LEGENDARY": {
+        "1": {
+          "otherNums": [
+            3.98,
+            0.0015,
+            50.5
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 0.05,
+            "HEALTH": 1,
+            "SWING_RANGE": 0.01
+          }
+        },
+        "100": {
+          "otherNums": [
+            200,
+            0.15,
+            100
+          ],
+          "statNums": {
+            "CRIT_CHANCE": 5,
+            "HEALTH": 100,
+            "SWING_RANGE": 1
+          }
+        }
+      }
+    },
+    "LION": {
+      "COMMON": {
+        "1": {
+          "otherNums": [
+            0.03,
+            0.03
+          ],
+          "statNums": {
+            "SPEED": 0.25,
+            "STRENGTH": 0.5,
+            "FEROCITY": 0.05
+          }
+        },
+        "100": {
+          "otherNums": [
+            3,
+            3
+          ],
+          "statNums": {
+            "SPEED": 25,
+            "STRENGTH": 50,
+            "FEROCITY": 5
+          }
+        }
+      },
+      "UNCOMMON": {
+        "1": {
+          "otherNums": [
+            0.05,
+            0.05
+          ],
+          "statNums": {
+            "SPEED": 0.25,
+            "STRENGTH": 0.5,
+            "FEROCITY": 0.05
+          }
+        },
+        "100": {
+          "otherNums": [
+            5,
+            5
+          ],
+          "statNums": {
+            "SPEED": 25,
+            "STRENGTH": 50,
+            "FEROCITY": 5
+          }
+        }
+      },
+      "RARE": {
+        "1": {
+          "otherNums": [
+            0.1,
+            0.1,
+            0.8
+          ],
+          "statNums": {
+            "SPEED": 0.25,
+            "STRENGTH": 0.5,
+            "FEROCITY": 0.05
+          }
+        },
+        "100": {
+          "otherNums": [
+            10,
+            10,
+            75
+          ],
+          "statNums": {
+            "SPEED": 25,
+            "STRENGTH": 50,
+            "FEROCITY": 5
+          }
+        }
+      },
+      "EPIC": {
+        "1": {
+          "otherNums": [
+            0.15,
+            0.15,
+            1
+          ],
+          "statNums": {
+            "SPEED": 0.25,
+            "STRENGTH": 0.5,
+            "FEROCITY": 0.05
+          }
+        },
+        "100": {
+          "otherNums": [
+            15,
+            15,
+            100
+          ],
+          "statNums": {
+            "SPEED": 25,
+            "STRENGTH": 50,
+            "FEROCITY": 5
+          }
+        }
+      },
+      "LEGENDARY": {
+        "1": {
+          "otherNums": [
+            0.2,
+            0.2,
+            1,
+            15
+          ],
+          "statNums": {
+            "SPEED": 0.25,
+            "STRENGTH": 0.5,
+            "FEROCITY": 0.05
+          }
+        },
+        "100": {
+          "otherNums": [
+            20,
+            20,
+            100,
+            150
+          ],
+          "statNums": {
+            "SPEED": 25,
+            "STRENGTH": 50,
+            "FEROCITY": 5
+          }
+        }
+      }
+    }
+  }
+}

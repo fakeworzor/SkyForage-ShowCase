@@ -1,0 +1,177 @@
+import ItemIcon from "@/components/ui/ItemIcon";
+
+export const metadata = {
+  title: "Gear, Enchants & Upgrades Optimization",
+  description:
+    "Complete gear progression guide: Axes, Armor, Equipment, Citrine Gemstones, Boosters, Reforges, Enchants, Pets, and SkyForage tools.",
+  category: "gear",
+  updatedFor: "0.27.0.24",
+  order: 1,
+};
+
+# Gear, Enchants & Upgrades Optimization
+
+Maximizing your Foraging performance requires optimizing four gear categories: **Axes**, **Armor**, **Equipment** (4 slots), and **Foraging Pets**. Every stat point in Foraging Fortune, Sweep, and Timber directly accelerates your log yield and whisper generation.
+
+## Gear Progression Stages
+
+<div className="grid md:grid-cols-3 gap-6 my-6 not-prose">
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="DECENT_AXE" size={28} />
+        <h3 className="font-pixel text-xl text-canopy m-0">Early Game</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Starting out in The Park & lower Moonglade Marsh.</p>
+      <ul className="text-xs text-fog space-y-2 list-none p-0 m-0">
+        <li><strong>Axe:</strong> <span className="text-bone font-medium">Seriously Damaged Axe</span> → <span className="text-bone font-medium">Decent Axe</span></li>
+        <li><strong>Armor:</strong> Growth / Protection or basic monster drops</li>
+        <li><strong>Equipment:</strong> Starter accessories</li>
+      </ul>
+      <p className="text-xs text-sap mt-4 mb-0"><strong>Focus:</strong> Unlock Galatea access and reach Foraging Level 10+.</p>
+    </div>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="FIGSTONE_AXE" size={28} />
+        <h3 className="font-pixel text-xl text-canopy m-0">Mid Game</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Chopping Fig and Mangrove trees in Moonglade Marsh & Murkwater Loch.</p>
+      <ul className="text-xs text-fog space-y-2 list-none p-0 m-0">
+        <li><strong>Axe:</strong> <span className="text-canopy font-medium">Figstone Splitter</span> (+25 Sweep / +35 Fortune)</li>
+        <li><strong>Armor:</strong> <span className="text-canopy font-medium">Fig Armor</span> (4pc: +40 Sweep / +120 Fortune)</li>
+        <li><strong>Equipment:</strong> <span className="text-bone font-medium">Mangrove Locket & Grippers</span></li>
+      </ul>
+      <p className="text-xs text-sap mt-4 mb-0"><strong>Focus:</strong> Build 50+ Sweep to break Mangrove trunks & roots comfortably.</p>
+    </div>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5 flex flex-col justify-between">
+    <div>
+      <div className="flex items-center gap-3 mb-3">
+        <ItemIcon itemId="HELIX_CHOPPER" size={28} />
+        <h3 className="font-pixel text-xl text-canopy m-0">End Game</h3>
+      </div>
+      <p className="text-sm text-fog mb-4">Chopping Toughness 150 Helix Trees in Torrhus Canyon.</p>
+      <ul className="text-xs text-fog space-y-2 list-none p-0 m-0">
+        <li><strong>Axe:</strong> <span className="text-canopy font-medium">Helix Chopper</span> (+50 Sweep / +50 Fortune + Frenzy)</li>
+        <li><strong>Armor:</strong> <span className="text-canopy font-medium">Helix Armor</span> (4pc: +80 Sweep / +180 Fortune)</li>
+        <li><strong>Equipment:</strong> <span className="text-bone font-medium">Honeycomb Necklace, David's Cloak, Safari/Torrhus Belt, Veilshroom Bracelet</span></li>
+      </ul>
+      <p className="text-xs text-sap mt-4 mb-0"><strong>Focus:</strong> Maximize Citrine gemstones, Boosters, and Level 57 cap unlocks.</p>
+    </div>
+  </div>
+</div>
+
+## The 4 Equipment Slots
+
+You can equip up to **4 pieces of equipment** at once:
+1. **Necklace**: <span className="text-canopy font-medium">Honeycomb Necklace</span> (+25 Fortune / +5 Sweep, crafted from Honeycomb collection) beats the starter Mangrove Locket (+5/+1).
+2. **Cloak**: <span className="text-canopy font-medium">David's Cloak</span> (starts at Common and dynamically gains up to **+60 Foraging Fortune / +30 Sweep** as you complete Forest Hunt milestones).
+3. **Belt**: Choose between two top options:
+   - **Safari Belt**: Scales up to **+55 Foraging Fortune, +30 Hunting Fortune, +5 Hunting Wisdom, +10 Cold Resistance** via Critter Safari milestones.
+   - **Torrhus Belt**: Provides **+10 Foraging Fortune, +2 Sweep, and +10% Starlyn Contest points** (essential for earning extra Safari Tickets).
+4. **Gloves / Bracelets**: **Gloves and Bracelets share the same slot!** The <span className="text-canopy font-medium">Veilshroom Bracelet</span> (+25 Fortune / +5 Sweep) replaces Mangrove Grippers (+5/+1).
+
+> [!NOTE]
+> Bracelets are not a 5th equipment slot. Because Gloves and Bracelets occupy the same equipment slot, the Veilshroom Bracelet competes directly with Mangrove Grippers and delivers 5x higher stat bonuses.
+
+## Stat Modifiers & Upgrade Mechanics
+
+### Citrine Gemstones
+Citrine gemstones grant flat **Foraging Fortune** when slotted into gear with Citrine gem slots (e.g. Helix Chopper has 2 slots, Helix Armor has 2 slots per piece).
+- **Stat Scaling**: Gemstone output scales with item rarity. For example, a **Flawless Citrine** grants +6 Fortune on Common/Uncommon gear, +8 on Rare, +10 on Epic, +12 on Legendary, and +16 on Mythic. A **Perfect Citrine** grants +20 Fortune on Mythic gear.
+
+### Reforges
+- **Axes**: <span className="text-canopy font-medium">Moonglade</span> reforge (Moonglade Stone).
+- **Armor**: <span className="text-canopy font-medium">Groovy</span> reforge (Groovy Stone).
+- **Equipment**: <span className="text-canopy font-medium">Marshy</span> reforge (Marshroom Stone, unlocked at Vinesap VIII) — provides up to **+4.5 Foraging Fortune** per equipment piece.
+
+### Forest Essence Stars (✪)
+Applied exclusively to **axes** at the Blacksmith using Forest Essence (up to 5 stars).
+- Each star adds **+2% of the axe's BASE Sweep and Foraging Fortune** (+10% total at 5 stars).
+- Stars multiply base stats only; reforge, gemstone, enchant, and booster bonuses are added flat after star scaling.
+
+### Maxim's Boosters
+Boosters are applied in an Anvil to Axes, Armor, and Equipment.
+- **Uncommon Boosters (Best-in-Slot)**:
+  - **Axe**: +10 Sweep / +20 Foraging Fortune / +3 Foraging Wisdom
+  - **Armor**: +5 Sweep / +10 Foraging Fortune / +2 Foraging Wisdom
+  - **Equipment**: +2 Sweep / +5 Foraging Fortune / +1 Foraging Wisdom
+
+### Recombobulator 3000
+Increases item rarity by 1 tier. Recombing an item does not change its base stats directly, but it **boosts the stat scaling of all applied Reforges and Citrine Gemstones**.
+
+## Essential Foraging Enchants
+
+<div className="space-y-4 my-6 not-prose">
+  <div className="bg-moss border border-thicket rounded-xl p-5">
+    <div className="flex items-center justify-between mb-2">
+      <h3 className="font-pixel text-base text-canopy m-0">Absorb (I–X)</h3>
+      <span className="text-xs bg-glade border border-thicket px-2 py-0.5 rounded text-sap font-mono">Axe Enchant</span>
+    </div>
+    <p className="text-sm text-fog m-0">Grants flat Foraging Fortune per level. Books sell up to tier I on Bazaar; tiers II–X are upgraded by using the tool while felling trees.</p>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5">
+    <div className="flex items-center justify-between mb-2">
+      <h3 className="font-pixel text-base text-canopy m-0">Forest Pledge (III–VI)</h3>
+      <span className="text-xs bg-glade border border-thicket px-2 py-0.5 rounded text-sap font-mono">Armor Enchant</span>
+    </div>
+    <p className="text-sm text-fog m-0">Grants <span className="text-sap font-medium">+2 Foraging Fortune per level</span> (+12 FF per armor piece at tier VI). Tiers III–V sell as books on Bazaar; reaching tier **VI** requires applying a **Water Hyacinth** to a piece holding tier V.</p>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5">
+    <div className="flex items-center justify-between mb-2">
+      <h3 className="font-pixel text-base text-canopy m-0">Petalfall (I–V)</h3>
+      <span className="text-xs bg-glade border border-thicket px-2 py-0.5 rounded text-sap font-mono">Axe Enchant</span>
+    </div>
+    <p className="text-sm text-fog m-0">Grants <span className="text-canopy font-medium">+0.2 Timber per level</span> (+1% total chance at tier V to fell an entire tree on your first melee cut).</p>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5">
+    <div className="flex items-center justify-between mb-2">
+      <h3 className="font-pixel text-base text-canopy m-0">First Impression (I–V)</h3>
+      <span className="text-xs bg-glade border border-thicket px-2 py-0.5 rounded text-sap font-mono">Ultimate Axe Enchant</span>
+    </div>
+    <p className="text-sm text-fog m-0">Grants <span className="text-canopy font-medium">+1 Sweep per level</span> on hit (doubled to +2/lvl on your first cut). Enforced as an Ultimate enchant: an axe can hold only one Ultimate enchant at a time!</p>
+  </div>
+
+  <div className="bg-moss border border-thicket rounded-xl p-5">
+    <div className="flex items-center justify-between mb-2">
+      <h3 className="font-pixel text-base text-canopy m-0">Karma (I–VI) & Utility Enchants</h3>
+      <span className="text-xs bg-glade border border-thicket px-2 py-0.5 rounded text-sap font-mono">Utility Enchants</span>
+    </div>
+    <p className="text-sm text-fog m-0">
+      - **Karma VI**: +1%/level chance of double Tree Gift loot. Tier VI requires applying a **Forest's Favor** to a tier V axe.<br/>
+      - **Missile V**: Reduces the Sweep penalty on thrown axe chops by 10%/level.<br/>
+      - **Woodsplitter VI** (Arcane): +5–40% damage to Woodland mobs.
+    </p>
+  </div>
+</div>
+
+## Foraging Pets
+
+Your active foraging pet provides massive stat boosts and utility:
+- **Jade Dragon (Level 200)**: The ultimate foraging pet. Unlocks **Symbiosis**, granting **+4 Foraging Fortune** for every other maxed foraging pet you own (+20 FF total).
+- **Giraffe**: Increases Sweep and log drop range.
+- **Lion**: Boosts damage against woodland mobs and adds flat Foraging Fortune.
+- **Ocelot**: Grants bonus Foraging XP to speed up level progression.
+- **Frog Pet**: Upgraded to Mythic via Kat's **Frogspawn Bucket**. Grants **+10 flat Sweep** along with situational Fortune buffs (*Hop* & *Happy Tree Friends*).
+
+## SkyForage Tools & Profile Analyzers
+
+Use our built-in suite of tools to analyze and optimize your loadout:
+
+1. **[Player Profile Lookup](/player)**:
+   - **Overview Tab**: Inspect your **Foraging Progression Weight** (7-component breakdown score out of 1,250).
+   - **Gear Section**: View NBT-decoded item tooltips, best-in-slot badges (★), unowned gear placeholders, and section **Est. Cost to Max** totals.
+2. **[Upgrades Recommender](/player)**:
+   - Live coin-per-stat upgrade engine ranking the cheapest available upgrades for **Foraging Fortune**, **Sweep**, and **Hunter Fortune**.
+   - Compares conversion routes (converting an owned predecessor vs. buying fresh) and highlights non-stat utility enchants (Karma VI, Missile V, Woodsplitter VI).
+3. **[Calculators](/calculators)**:
+   - **[Sweep Calculator](/calculators/sweep)**: Test your Sweep against tree Toughness (10, 50, 150) and chop order penalties.
+   - **[XP Calculator](/calculators/xp)**: Plan your time and Starlyn contest requirements to reach Level 57.
+   - **[Profit Calculator](/calculators/profit)**: Compare raw vs enchanted log margins and Tree Gift drop values.

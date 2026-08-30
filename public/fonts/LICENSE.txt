@@ -1,0 +1,5 @@
+skyforage-symbols.woff2 is a 36-glyph subset of GNU Unifont 16.0.04
+(https://unifoundry.com/unifont/), renamed to "SkyForage Symbols" for this
+project. GNU Unifont is dual-licensed under the SIL Open Font License 1.1
+and the GNU GPL v2+ with the GNU font embedding exception; this subset is
+used under the SIL OFL 1.1 (https://openfontlicense.org).
